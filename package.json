@@ -1,0 +1,26 @@
+{
+  "name": "wordlangi",
+  "version": "1.0.0",
+  "description": "WordLangi — сервис изучения иностранных слов: фронтенд на чистом JS + бэкенд на Express с базой данных SQLite.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --experimental-sqlite server.js",
+    "dev": "node --experimental-sqlite --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": [
+    "education",
+    "vocabulary",
+    "spaced-repetition",
+    "express",
+    "sqlite"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2"
+  }
+}
